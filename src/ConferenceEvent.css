@@ -1,0 +1,113 @@
+/* --- Estructura Global --- */
+.app-container {
+    transition: all 0.5s ease-in-out;
+}
+
+/* --- Landing Page (Imagen de fondo: 1 punto) --- */
+.landing-page {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* --- Cuadrícula de Plantas (Catálogo) --- */
+.plant-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+    padding: 20px;
+}
+
+.category-title {
+    color: #2e7d32;
+    border-bottom: 2px solid #2e7d32;
+    margin: 30px 20px 10px 20px;
+    padding-bottom: 5px;
+}
+
+/* --- Tarjetas de Producto --- */
+.plant-card {
+    width: 280px;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    background: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.plant-card:hover {
+    transform: translateY(-5px);
+}
+
+.plant-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* --- Botones --- */
+.add-btn {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 10px;
+}
+
+.add-btn:hover {
+    background-color: #45a049;
+}
+
+.add-btn.disabled {
+    background-color: #9e9e9e;
+    cursor: not-allowed;
+}
+
+.delete-btn {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background-color: #c0392b;
+}
+
+/* --- Carrito en Navbar --- */
+.cart-container {
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 5px 15px;
+    border-radius: 20px;
+    transition: background 0.3s;
+    cursor: pointer;
+}
+
+.cart-container:hover {
+    background: rgba(255, 255, 255, 0.4);
+}
+
+.cart-badge {
+    margin-left: 8px;
+    font-weight: bold;
+}
